@@ -69,16 +69,16 @@ StockSense aggregates data from Yahoo Finance, NSE, and Screener.in via a custom
 ```text
 ┌─────────────────────────────────────────────────────────────────┐
 │                        CLIENT (Next.js)                         │
-│              TypeScript · App Router · Tailwind CSS v4           │
-│         Dashboard · Screener · Analysis · Paper Trading          │
+│              TypeScript · App Router · Tailwind CSS v4          │
+│         Dashboard · Screener · Analysis · Paper Trading         │
 └───────────────────────────┬─────────────────────────────────────┘
                             │ HTTPS (REST / Server Actions)
                             ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                      SUPABASE (PostgreSQL)                       │
-│                                                                  │
-│  • RLS Auth      • stocks table        • live_prices table       │
-│  • User Profiles • Portfolios          • Watchlists              │
+│                      SUPABASE (PostgreSQL)                      │
+│                                                                 │
+│  • RLS Auth      • stocks table        • live_prices table      │
+│  • User Profiles • Portfolios          • Watchlists             │
 └──────────────┬─────────────────────────────┬────────────────────┘
                │ Write                       │ Write
                ▼                             ▼
